@@ -5,7 +5,7 @@ public class FlightBookingSystem {
 
     private static final String DB_URL = "jdbc:mysql://localhost:3306/python";
     private static final String DB_USER = "root";
-    private static final String DB_PASS = "Rakesh@2793";
+    private static final String DB_PASS = "your_password";
     private static final String ADMIN_USER = "admin";
     private static final String ADMIN_PASS = "admin123";
 
@@ -149,3 +149,4 @@ public class FlightBookingSystem {
         }
     }
 }
+
